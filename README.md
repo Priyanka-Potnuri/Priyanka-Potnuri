@@ -24,16 +24,28 @@ A Computer Science graduate who enjoys exploring technology, building practical 
 ## 🚀 Projects
 
 ### 01. [Face Recognition with Anti-Spoofing](https://github.com/Priyanka-Potnuri/AI-Based-Anti-spoofing-face-recognition)
+Technologies: Python · Computer Vision · Machine Learning
+Libraries: OpenCV · MediaPipe · Scikit-image · Scikit-learn · NumPy · Joblib
 
 ### 02. [Network IDS Simulator](https://github.com/Priyanka-Potnuri/Network-IDS-Simulator)
+Technologies: Python · Flask · Network Intrusion Detection
+Libraries: Flask,Matplotlib
 
 ### 03. [Flask-Based Machine Learning Network IDS Simulator](https://github.com/Priyanka-Potnuri/Flask-Based-ML-Network-IDS-Simulator)
+Technologies: Python · Flask · Machine Learning · Network Security
+Libraries: NumPy · Scikit-learn · Matplotlib
 
 ### 04. [Image Steganography Tool](https://github.com/Priyanka-Potnuri/Image-Steganography-Tool)
+Technologies: Python · Image Steganography
+Libraries: OpenCV · OS · String . Pillow (PIL)
 
 ### 05. [Core Network Scripts](https://github.com/Priyanka-Potnuri/Core-Network-Scripts)
+Technologies: Python · Computer Networking · Port Scanning
+Libraries: Socket · Sys · Datetime
 
 ### 06. [Food Delivery Website](https://github.com/Priyanka-Potnuri/Food-Website)
+Technologies: HTML · CSS · Frontend Web Development
+Libraries: Boxicons
 
 ## 🤝 Connect With Me
 
