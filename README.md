@@ -23,7 +23,7 @@ A Computer Science graduate who enjoys exploring technology, building practical 
 
 ## 🚀 Projects
 
-### 01. [Face Recognition with Anti-Spoofing](https://github.com/YOUR_USERNAME/REPO_NAME)
+### 01. [Face Recognition with Anti-Spoofing](https://github.com/Priyanka-Potnuri/AI-Based-Anti-spoofing-face-recognition)
 
 ### 02. [Network IDS Simulator](https://github.com/Priyanka-Potnuri/Network-IDS-Simulator)
 
